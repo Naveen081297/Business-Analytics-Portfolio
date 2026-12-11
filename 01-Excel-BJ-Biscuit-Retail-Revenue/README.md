@@ -10,7 +10,7 @@ B&J's leadership could not see what drives sales and profit. The 12,000 sales re
 4. **Built KPIs** with Pivot Tables for products, customers (gender, age group, top buyers), sales reps, cities and payment methods.
 5. **Created 7 charts** and an **interactive dashboard** with 5 KPI cards, slicers and a timeline.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](images/Dashboard.png)
 
 ## Key numbers
 | Revenue | Profit | Margin | Packets sold |
